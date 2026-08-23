@@ -6,7 +6,7 @@
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0-blue.svg" alt="License"></a>
   <img src="https://img.shields.io/badge/cost-Free_Forever-green" alt="Free">
-  <img src="https://img.shields.io/badge/status-Active-brightgreen" alt="Active">
+  <img src="https://img.shields.io/badge/status-Prototype-yellow" alt="Prototype">
   <img src="https://img.shields.io/badge/WHO_priority-Critical-ef4444" alt="WHO Critical Priority">
   <img src="https://img.shields.io/badge/antibiogram-AI_generated-f59e0b" alt="AI Antibiogram">
   <a href="https://mama.oliwoods.ai"><img src="https://img.shields.io/badge/Built_with-MAMA-8b5cf6" alt="Built with MAMA"></a>
@@ -14,6 +14,17 @@
 </p>
 
 ---
+
+---
+
+## Status / Honesty
+
+This repository is a **prototype library** under the Mama Foundation (Scheme C). It is **not** production clinical software, **not** HIPAA certified, and **not** cleared for care delivery.
+
+- Maturity: **Prototype**
+- Portal path: [https://mama.oliwoods.ai/foundation/amr-guard](https://mama.oliwoods.ai/foundation/amr-guard)
+- See [MAMA-MSTR#959](https://github.com/OliWoods-Org/MAMA-MSTR/issues/959)
+
 
 > **Antimicrobial resistance directly killed 1.27 million people in 2019 — more than HIV/AIDS or malaria — and contributed to 4.95 million deaths. By 2050, it is projected to kill 10 million people per year, surpassing cancer as the world's leading cause of death.** The primary driver is inappropriate antibiotic prescribing: broad-spectrum drugs when narrow-spectrum would work, antibiotics for viral infections, incomplete courses, and agricultural overuse. **This library is the stewardship layer that clinicians are missing: AI-guided narrow-spectrum recommendations calibrated to local resistance patterns, real-time antibiogram generation from culture data, de-escalation decision support, and resistance trend surveillance.** Every unnecessary broad-spectrum prescription we prevent is a preserved treatment option for the next patient who needs it.
 
